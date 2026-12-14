@@ -1,0 +1,38 @@
+[
+  {
+    "id": "leanbatch",
+    "title": "LeanBatch",
+    "description": "Een teamproject voor meal prep, met onder andere recepten, ingrediënten, voedingsscores en aanbevelingen.",
+    "contribution": "Ik werkte onder meer aan de prep-score voor ingrediënten, receptbeheer en tagbeheer. De prep-score combineert meerdere onderdelen; voor de smaakcomponent wordt een RandomForest-model gebruikt.",
+    "tech": ["PHP", "Laravel", "Blade", "Livewire", "MongoDB", "Rubix ML"],
+    "projectUrl": "https://github.com/AdA-Informatica/leanbatch",
+    "image": "/img/leanbatch.png"
+  },
+  {
+    "id": "newpipe-ipv4",
+    "title": "IPv4-only optie voor NewPipe",
+    "description": "Een bijdrage aan NewPipe met een instelling waarmee gebruikers IPv6 voor netwerkverzoeken kunnen uitschakelen. Ik voegde de instelling en een aangepaste DNS-resolver toe en koppelde die aan de netwerkclient. De pull request staat nog open.",
+    "contribution": "Instellingenscherm, DNS-resolver en integratie met de OkHttp-client.",
+    "tech": ["Android", "Java", "Kotlin", "OkHttp", "DNS"],
+    "projectUrl": "https://github.com/TeamNewPipe/NewPipe",
+    "image": "/img/NewPipe.png"
+  },
+  {
+    "id": "SDMW",
+    "title": "SDMW",
+    "description": "Een Android app voor jongeren, monitoren en gemeenten om evenementen te bekijken, beheren en bijwonen.",
+    "contribution": "Ik werkte onder meer aan het evenementenoverzicht en aanmaken van evenementen, en bouwde functionaliteit voor het registreren van aanwezigheid.",
+    "tech": ["Kotlin", "Android", "Gradle", "MySQL"],
+    "projectUrl": "https://github.com/AdA-Informatica/sdmw-t-de-floyds",
+    "image": "/img/SDMW.png"
+  },
+  {
+    "id": "portfolio",
+    "title": "Portfolio Website",
+    "description": "Een persoonlijke portfolio website, gemaakt met React.",
+    "contribution": "Zelf ontworpen en gebouwd.",
+    "tech": ["React", "JavaScript", "CSS"],
+    "projectUrl": "https://github.com/JensvanDijk/portfolio",
+    "image": "/public/logo.svg"
+  }
+]

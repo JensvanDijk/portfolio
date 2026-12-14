@@ -1,0 +1,105 @@
+.hero {
+    padding: 80px clamp(16px, 4vw, 32px);
+    background: linear-gradient(135deg, #2563eb, #1e3a8a);
+    color: white;
+}
+
+.hero-content {
+    max-width: 1000px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.hero-text { max-width: 600px; }
+
+.hero-text h1 {
+    margin: 0 0 24px;
+    font-size: clamp(24px, 3.2vw, 36px);
+    line-height: 1.3;
+    font-weight: 700;
+}
+
+.highlight { white-space: nowrap; color: #bfdbfe; }
+
+.hero-intro {
+    margin: 0 0 24px;
+    color: rgba(255, 255, 255, 0.9);
+    font-size: 17px;
+}
+
+.hero .btn-primary { background: white; color: var(--accent-dark); }
+.hero .btn-primary:hover { background: var(--accent-tint); }
+
+.hero-image {
+    flex-shrink: 0;
+    width: clamp(180px, 24vw, 260px);
+    aspect-ratio: 1;
+    object-fit: cover;
+    border-radius: 50%;
+    background: #f1f5f9;
+    border: 3px solid rgba(255, 255, 255, 0.5);
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.12);
+}
+
+.featured {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 48px clamp(16px, 4vw, 32px) 0;
+}
+
+.featured-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+}
+
+.featured-grid .project-card {
+    grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+    grid-template-areas: "info image";
+    align-items: center;
+}
+
+.featured-label {
+    display: block;
+    margin-bottom: 12px;
+    color: var(--accent);
+    font-size: 14px;
+    font-weight: 700;
+}
+
+
+.info-cards {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 48px clamp(16px, 4vw, 32px) 60px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.info-card {
+    padding: 28px 24px;
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.info-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(15, 23, 42, 0.08);
+}
+
+.info-card h3 { margin: 0 0 10px; font-size: 17px; }
+.info-card p { margin: 0; color: var(--muted); font-size: 15px; }
+
+@media (max-width: 900px) {
+    .hero-content { flex-direction: column-reverse; text-align: center; }
+    .featured-grid .project-card {
+        grid-template-columns: minmax(0, 1fr);
+        grid-template-areas: "info" "image";
+    }
+    .info-cards { grid-template-columns: 1fr; }
+}
