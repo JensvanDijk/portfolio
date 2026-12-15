@@ -1,16 +1,48 @@
-# React + Vite
+# Portfolio Jens van Dijk
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Mijn persoonlijke portfolio, gebouwd met React en Vite. Hier vind je een overzicht van mijn projecten, vaardigheden, ervaring en opleiding.
 
-Currently, two official plugins are available:
+**Live:** [www.dijkvanjens.nl](https://www.dijkvanjens.nl)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Over de site
 
-## React Compiler
+- **Home:** korte introductie, uitgelicht project en een overzicht van vaardigheden, ervaring en opleiding.
+- **Projecten:** alle projecten met beschrijving, gebruikte technologieën, afbeelding en een link naar GitHub.
+- **Contact:** e-mail, GitHub en LinkedIn in de footer.
+- Responsive ontwerp, werkt op mobiel, tablet en desktop.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Technologieën
 
-## Expanding the ESLint configuration
+- [React](https://react.dev/)
+- [Vite](https://vite.dev/)
+- [React Router](https://reactrouter.com/)
+- CSS (zonder framework)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Starten
+
+```
+npm install
+npm run dev
+```
+
+De site draait dan op `http://localhost:5173`.
+
+## Bouwen
+
+```
+npm run build
+npm run preview
+```
+
+## Projectstructuur
+
+```
+public/           Statische bestanden (logo, afbeeldingen)
+src/
+├── components/   Herbruikbare componenten (Navbar, Footer, ProjectCard, ScrollToTop)
+├── pages/        Pagina's (Home, Projects)
+├── css/          Stylesheets per onderdeel
+├── data/         projects.json met de projectgegevens
+├── App.jsx       Routes en layout
+└── main.jsx      Entry point
+```
